@@ -1,5 +1,7 @@
 package org.leetcode.dto;
 
+import java.sql.Array;
+
 public class Instance {
 
     public static TreeNode getInstanceTreeNode(){
@@ -74,5 +76,19 @@ public class Instance {
         node6.next = node7;
         return node1;
     }
+
+    public static int[] getRandomArray(int length) {
+        int[] array = new int[length];
+        for (int i = 0; i < length; i++) {
+            array[i] = i;
+        }
+        return array;
+    }
+
+    public static int[] getExampleArray1() {
+        int[] array = {73,74,75,71,69,72,76,73};
+        return array;
+    }
+
 
 }
