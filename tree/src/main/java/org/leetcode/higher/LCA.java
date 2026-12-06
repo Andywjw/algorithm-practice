@@ -55,6 +55,6 @@ public class LCA {
 
     public static void main(String[] args) {
         LCA lca = new LCA();
-        lca.find(Instance.getInstanceNode(), 5);
+        lca.find(Instance.getInstanceTreeNode(), 5);
     }
 }
