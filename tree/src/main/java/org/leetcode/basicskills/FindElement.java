@@ -16,12 +16,12 @@ public class FindElement {
            return root;
        }
 
-       TreeNode leftTreeNode = find(root.leftNode, val);
+       TreeNode leftTreeNode = find(root.left, val);
        if (leftTreeNode != null) {
            return leftTreeNode;
        }
 
-        TreeNode rightTreeNode = find(root.rightNode, val);
+        TreeNode rightTreeNode = find(root.right, val);
         if (rightTreeNode != null) {
             return rightTreeNode;
         }
@@ -41,8 +41,8 @@ public class FindElement {
             return root;
         }
 
-        TreeNode left = find2(root.leftNode, val);
-        TreeNode right = find2(root.rightNode, val);
+        TreeNode left = find2(root.left, val);
+        TreeNode right = find2(root.right, val);
         return left != null ? left : right;
     }
 

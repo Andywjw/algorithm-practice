@@ -11,8 +11,8 @@ public class FindOneOfTwoElement {
         if (root.val == val1 || root.val == val2) {
             return root;
         }
-        TreeNode left = findOneOfTwoElement(root.leftNode, val1, val2);
-        TreeNode right = findOneOfTwoElement(root.rightNode, val1, val2);
+        TreeNode left = findOneOfTwoElement(root.left, val1, val2);
+        TreeNode right = findOneOfTwoElement(root.right, val1, val2);
         return  left != null ? left :right;
     }
     public static void main(String[] args) {

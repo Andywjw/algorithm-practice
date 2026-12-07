@@ -14,14 +14,14 @@ public class Instance {
         TreeNode node7 = new TreeNode(7);
         TreeNode node8 = new TreeNode(8);
         TreeNode node9 = new TreeNode(9);
-        node1.leftNode = node2;
-        node1.rightNode = node3;
-        node2.leftNode = node4;
-        node2.rightNode = node5;
-        node3.leftNode = node6;
-        node3.rightNode = node7;
-        node4.leftNode = node8;
-        node4.rightNode = node9;
+        node1.left = node2;
+        node1.right = node3;
+        node2.left = node4;
+        node2.right = node5;
+        node3.left = node6;
+        node3.right = node7;
+        node4.left = node8;
+        node4.right = node9;
         return node1;
     }
 

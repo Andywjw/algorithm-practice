@@ -20,11 +20,11 @@ public class LCA {
         if (root.val == val) {
             return root;
         }
-        if (root.leftNode != null) {
-            findRoot(root.leftNode, val);
+        if (root.left != null) {
+            findRoot(root.left, val);
         }
-        if (root.rightNode != null) {
-            findRoot(root.rightNode, val);
+        if (root.right != null) {
+            findRoot(root.right, val);
         }
         return null;
     }
@@ -39,12 +39,12 @@ public class LCA {
             return root;
         }
         // root 不是目标节点，那就去左子树找
-        TreeNode left = find(root.leftNode, val);
+        TreeNode left = find(root.left, val);
         if (left != null) {
             return left;
         }
         // 左子树找不着，那就去右子树找
-        TreeNode right = find(root.rightNode, val);
+        TreeNode right = find(root.right, val);
         if (right != null) {
             return right;
         }
